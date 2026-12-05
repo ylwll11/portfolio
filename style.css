@@ -79,8 +79,8 @@ footer{background:var(--navy);color:var(--white);padding:clamp(56px,8vw,96px) cl
 footer h2{color:var(--lime)}
 .tel{display:inline-block;margin-top:28px;font:700 clamp(30px,6vw,72px)/1 Oswald,sans-serif;text-decoration:none;color:var(--white);border-bottom:6px solid var(--lime)}
 .tel:hover{color:var(--lime)}
-.mail{display:table;margin-top:28px;font:700 clampclamp(30px,6vw,72px)/1 Oswald,sans-serif;text-decoration:none;color:var(--white);border-bottom:6px solid var(--lime);overflow-wrap:anywhere}
-.mail:hover{color:var(--lime)}
+a.mail{display:table;margin-top:28px;font:700 clamp(24px,5vw,72px)/1 Oswald,sans-serif;text-decoration:none;color:var(--white);border-bottom:6px solid var(--lime);overflow-wrap:anywhere}
+a.mail:hover{color:var(--lime)}
 .small{margin:64px 0 0;font-size:14px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 a:focus-visible,.tgl:focus-visible{outline:3px solid var(--hl);outline-offset:3px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}.bar{transform:none}}
